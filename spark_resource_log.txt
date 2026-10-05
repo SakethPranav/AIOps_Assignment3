@@ -1,0 +1,828 @@
+14:37:47
+spark_master	CPU=0.13%	MEM=198.7MiB / 14.24GiB	MEM%=1.36%
+spark_worker_a	CPU=0.13%	MEM=107.3MiB / 14.24GiB	MEM%=0.74%
+spark_worker_b	CPU=0.12%	MEM=164.6MiB / 14.24GiB	MEM%=1.13%
+14:37:49
+spark_master	CPU=0.18%	MEM=198.7MiB / 14.24GiB	MEM%=1.36%
+spark_worker_a	CPU=0.16%	MEM=107.3MiB / 14.24GiB	MEM%=0.74%
+spark_worker_b	CPU=0.15%	MEM=164.6MiB / 14.24GiB	MEM%=1.13%
+14:37:52
+spark_master	CPU=0.30%	MEM=198.7MiB / 14.24GiB	MEM%=1.36%
+spark_worker_a	CPU=0.13%	MEM=107.3MiB / 14.24GiB	MEM%=0.74%
+spark_worker_b	CPU=0.16%	MEM=164.6MiB / 14.24GiB	MEM%=1.13%
+14:37:56
+spark_master	CPU=0.12%	MEM=198.7MiB / 14.24GiB	MEM%=1.36%
+spark_worker_a	CPU=0.10%	MEM=107.3MiB / 14.24GiB	MEM%=0.74%
+spark_worker_b	CPU=0.13%	MEM=164.6MiB / 14.24GiB	MEM%=1.13%
+14:37:59
+spark_master	CPU=0.13%	MEM=198.7MiB / 14.24GiB	MEM%=1.36%
+spark_worker_a	CPU=0.15%	MEM=107.3MiB / 14.24GiB	MEM%=0.74%
+spark_worker_b	CPU=0.11%	MEM=164.6MiB / 14.24GiB	MEM%=1.13%
+14:38:02
+spark_master	CPU=0.17%	MEM=198.6MiB / 14.24GiB	MEM%=1.36%
+spark_worker_a	CPU=0.16%	MEM=107.3MiB / 14.24GiB	MEM%=0.74%
+spark_worker_b	CPU=0.11%	MEM=164.6MiB / 14.24GiB	MEM%=1.13%
+14:38:05
+spark_master	CPU=0.12%	MEM=198.6MiB / 14.24GiB	MEM%=1.36%
+spark_worker_a	CPU=0.16%	MEM=107.3MiB / 14.24GiB	MEM%=0.74%
+spark_worker_b	CPU=0.12%	MEM=164.6MiB / 14.24GiB	MEM%=1.13%
+14:38:08
+spark_master	CPU=0.15%	MEM=198.6MiB / 14.24GiB	MEM%=1.36%
+spark_worker_a	CPU=0.11%	MEM=107.6MiB / 14.24GiB	MEM%=0.74%
+spark_worker_b	CPU=0.12%	MEM=164.6MiB / 14.24GiB	MEM%=1.13%
+14:38:11
+spark_master	CPU=0.13%	MEM=198.6MiB / 14.24GiB	MEM%=1.36%
+spark_worker_a	CPU=0.13%	MEM=107.3MiB / 14.24GiB	MEM%=0.74%
+spark_worker_b	CPU=0.14%	MEM=164.6MiB / 14.24GiB	MEM%=1.13%
+14:38:14
+spark_master	CPU=0.13%	MEM=198.6MiB / 14.24GiB	MEM%=1.36%
+spark_worker_a	CPU=0.13%	MEM=107.3MiB / 14.24GiB	MEM%=0.74%
+spark_worker_b	CPU=0.14%	MEM=164.6MiB / 14.24GiB	MEM%=1.13%
+14:38:17
+spark_master	CPU=0.13%	MEM=198.6MiB / 14.24GiB	MEM%=1.36%
+spark_worker_a	CPU=0.14%	MEM=107.3MiB / 14.24GiB	MEM%=0.74%
+spark_worker_b	CPU=0.10%	MEM=164.6MiB / 14.24GiB	MEM%=1.13%
+14:38:20
+spark_master	CPU=74.92%	MEM=253.5MiB / 14.24GiB	MEM%=1.74%
+spark_worker_a	CPU=0.13%	MEM=107.3MiB / 14.24GiB	MEM%=0.74%
+spark_worker_b	CPU=0.11%	MEM=164.6MiB / 14.24GiB	MEM%=1.13%
+14:38:23
+spark_master	CPU=171.09%	MEM=469.9MiB / 14.24GiB	MEM%=3.22%
+spark_worker_a	CPU=0.11%	MEM=107.3MiB / 14.24GiB	MEM%=0.74%
+spark_worker_b	CPU=0.10%	MEM=164.6MiB / 14.24GiB	MEM%=1.13%
+14:38:26
+spark_master	CPU=160.55%	MEM=603.4MiB / 14.24GiB	MEM%=4.14%
+spark_worker_a	CPU=184.47%	MEM=257.5MiB / 14.24GiB	MEM%=1.77%
+spark_worker_b	CPU=225.44%	MEM=399.9MiB / 14.24GiB	MEM%=2.74%
+14:38:29
+spark_master	CPU=180.40%	MEM=680.7MiB / 14.24GiB	MEM%=4.67%
+spark_worker_a	CPU=4.81%	MEM=372.8MiB / 14.24GiB	MEM%=2.56%
+spark_worker_b	CPU=78.92%	MEM=416.5MiB / 14.24GiB	MEM%=2.86%
+14:38:32
+spark_master	CPU=288.38%	MEM=743.8MiB / 14.24GiB	MEM%=5.10%
+spark_worker_a	CPU=39.73%	MEM=389.2MiB / 14.24GiB	MEM%=2.67%
+spark_worker_b	CPU=104.65%	MEM=454MiB / 14.24GiB	MEM%=3.11%
+14:38:35
+spark_master	CPU=208.11%	MEM=771.5MiB / 14.24GiB	MEM%=5.29%
+spark_worker_a	CPU=37.92%	MEM=400MiB / 14.24GiB	MEM%=2.74%
+spark_worker_b	CPU=36.40%	MEM=468.5MiB / 14.24GiB	MEM%=3.21%
+14:38:38
+spark_master	CPU=106.47%	MEM=805MiB / 14.24GiB	MEM%=5.52%
+spark_worker_a	CPU=0.27%	MEM=399.2MiB / 14.24GiB	MEM%=2.74%
+spark_worker_b	CPU=192.77%	MEM=524.1MiB / 14.24GiB	MEM%=3.59%
+14:38:41
+spark_master	CPU=411.73%	MEM=903.1MiB / 14.24GiB	MEM%=6.19%
+spark_worker_a	CPU=80.63%	MEM=431MiB / 14.24GiB	MEM%=2.96%
+spark_worker_b	CPU=27.85%	MEM=525.5MiB / 14.24GiB	MEM%=3.60%
+14:38:44
+spark_master	CPU=54.27%	MEM=918.9MiB / 14.24GiB	MEM%=6.30%
+spark_worker_a	CPU=329.32%	MEM=484MiB / 14.24GiB	MEM%=3.32%
+spark_worker_b	CPU=195.60%	MEM=809.9MiB / 14.24GiB	MEM%=5.55%
+14:38:48
+spark_master	CPU=0.43%	MEM=918.4MiB / 14.24GiB	MEM%=6.30%
+spark_worker_a	CPU=117.21%	MEM=1024MiB / 14.24GiB	MEM%=7.02%
+spark_worker_b	CPU=115.48%	MEM=994.3MiB / 14.24GiB	MEM%=6.82%
+14:38:51
+spark_master	CPU=1.16%	MEM=918.9MiB / 14.24GiB	MEM%=6.30%
+spark_worker_a	CPU=128.41%	MEM=1.129GiB / 14.24GiB	MEM%=7.93%
+spark_worker_b	CPU=197.09%	MEM=1.204GiB / 14.24GiB	MEM%=8.46%
+14:38:54
+spark_master	CPU=0.45%	MEM=924.3MiB / 14.24GiB	MEM%=6.34%
+spark_worker_a	CPU=174.78%	MEM=1.154GiB / 14.24GiB	MEM%=8.10%
+spark_worker_b	CPU=115.38%	MEM=1.29GiB / 14.24GiB	MEM%=9.06%
+14:38:57
+spark_master	CPU=0.40%	MEM=924.4MiB / 14.24GiB	MEM%=6.34%
+spark_worker_a	CPU=105.46%	MEM=1.158GiB / 14.24GiB	MEM%=8.13%
+spark_worker_b	CPU=104.61%	MEM=1.294GiB / 14.24GiB	MEM%=9.08%
+14:39:00
+spark_master	CPU=1.06%	MEM=924.4MiB / 14.24GiB	MEM%=6.34%
+spark_worker_a	CPU=141.38%	MEM=1.183GiB / 14.24GiB	MEM%=8.31%
+spark_worker_b	CPU=137.71%	MEM=1.297GiB / 14.24GiB	MEM%=9.11%
+14:39:03
+spark_master	CPU=2.51%	MEM=924.9MiB / 14.24GiB	MEM%=6.34%
+spark_worker_a	CPU=136.19%	MEM=1.119GiB / 14.24GiB	MEM%=7.86%
+spark_worker_b	CPU=173.67%	MEM=1.308GiB / 14.24GiB	MEM%=9.18%
+14:39:06
+spark_master	CPU=0.48%	MEM=925.7MiB / 14.24GiB	MEM%=6.35%
+spark_worker_a	CPU=124.20%	MEM=1.154GiB / 14.24GiB	MEM%=8.10%
+spark_worker_b	CPU=102.95%	MEM=1.31GiB / 14.24GiB	MEM%=9.20%
+14:39:09
+spark_master	CPU=5.14%	MEM=926.8MiB / 14.24GiB	MEM%=6.36%
+spark_worker_a	CPU=118.24%	MEM=1.194GiB / 14.24GiB	MEM%=8.39%
+spark_worker_b	CPU=118.71%	MEM=1.311GiB / 14.24GiB	MEM%=9.21%
+14:39:12
+spark_master	CPU=7.82%	MEM=925.8MiB / 14.24GiB	MEM%=6.35%
+spark_worker_a	CPU=166.67%	MEM=1.198GiB / 14.24GiB	MEM%=8.42%
+spark_worker_b	CPU=150.71%	MEM=1.309GiB / 14.24GiB	MEM%=9.19%
+14:39:15
+spark_master	CPU=1.04%	MEM=926.3MiB / 14.24GiB	MEM%=6.35%
+spark_worker_a	CPU=108.34%	MEM=1.2GiB / 14.24GiB	MEM%=8.43%
+spark_worker_b	CPU=113.91%	MEM=1.31GiB / 14.24GiB	MEM%=9.20%
+14:39:18
+spark_master	CPU=0.36%	MEM=925.5MiB / 14.24GiB	MEM%=6.35%
+spark_worker_a	CPU=126.16%	MEM=1.201GiB / 14.24GiB	MEM%=8.43%
+spark_worker_b	CPU=169.71%	MEM=1.316GiB / 14.24GiB	MEM%=9.24%
+14:39:21
+spark_master	CPU=0.56%	MEM=927.1MiB / 14.24GiB	MEM%=6.36%
+spark_worker_a	CPU=102.60%	MEM=1.22GiB / 14.24GiB	MEM%=8.57%
+spark_worker_b	CPU=101.60%	MEM=1.315GiB / 14.24GiB	MEM%=9.23%
+14:39:24
+spark_master	CPU=0.43%	MEM=926MiB / 14.24GiB	MEM%=6.35%
+spark_worker_a	CPU=108.43%	MEM=1.229GiB / 14.24GiB	MEM%=8.63%
+spark_worker_b	CPU=103.28%	MEM=1.318GiB / 14.24GiB	MEM%=9.25%
+14:39:26
+spark_master	CPU=6.46%	MEM=926.5MiB / 14.24GiB	MEM%=6.35%
+spark_worker_a	CPU=124.40%	MEM=1.248GiB / 14.24GiB	MEM%=8.77%
+spark_worker_b	CPU=125.39%	MEM=1.319GiB / 14.24GiB	MEM%=9.26%
+14:39:29
+spark_master	CPU=6.56%	MEM=925.6MiB / 14.24GiB	MEM%=6.35%
+spark_worker_a	CPU=228.97%	MEM=1.268GiB / 14.24GiB	MEM%=8.90%
+spark_worker_b	CPU=104.44%	MEM=1.317GiB / 14.24GiB	MEM%=9.25%
+14:39:32
+spark_master	CPU=1.01%	MEM=918.9MiB / 14.24GiB	MEM%=6.30%
+spark_worker_a	CPU=103.52%	MEM=1.268GiB / 14.24GiB	MEM%=8.90%
+spark_worker_b	CPU=117.49%	MEM=1.315GiB / 14.24GiB	MEM%=9.24%
+14:39:35
+spark_master	CPU=1.53%	MEM=906.4MiB / 14.24GiB	MEM%=6.22%
+spark_worker_a	CPU=121.92%	MEM=1.26GiB / 14.24GiB	MEM%=8.85%
+spark_worker_b	CPU=169.12%	MEM=1.312GiB / 14.24GiB	MEM%=9.22%
+14:39:38
+spark_master	CPU=0.42%	MEM=904.7MiB / 14.24GiB	MEM%=6.20%
+spark_worker_a	CPU=184.33%	MEM=1.265GiB / 14.24GiB	MEM%=8.89%
+spark_worker_b	CPU=114.85%	MEM=1.306GiB / 14.24GiB	MEM%=9.17%
+14:39:41
+spark_master	CPU=0.94%	MEM=903.2MiB / 14.24GiB	MEM%=6.19%
+spark_worker_a	CPU=101.89%	MEM=1.265GiB / 14.24GiB	MEM%=8.89%
+spark_worker_b	CPU=134.00%	MEM=1.309GiB / 14.24GiB	MEM%=9.19%
+14:39:45
+spark_master	CPU=1.44%	MEM=902.5MiB / 14.24GiB	MEM%=6.19%
+spark_worker_a	CPU=116.42%	MEM=1.266GiB / 14.24GiB	MEM%=8.89%
+spark_worker_b	CPU=143.19%	MEM=1.312GiB / 14.24GiB	MEM%=9.21%
+14:39:48
+spark_master	CPU=0.34%	MEM=902MiB / 14.24GiB	MEM%=6.19%
+spark_worker_a	CPU=114.51%	MEM=1.032GiB / 14.24GiB	MEM%=7.25%
+spark_worker_b	CPU=116.57%	MEM=1.313GiB / 14.24GiB	MEM%=9.22%
+14:39:51
+spark_master	CPU=0.39%	MEM=902MiB / 14.24GiB	MEM%=6.19%
+spark_worker_a	CPU=101.36%	MEM=1.158GiB / 14.24GiB	MEM%=8.13%
+spark_worker_b	CPU=134.83%	MEM=1.317GiB / 14.24GiB	MEM%=9.25%
+14:39:53
+spark_master	CPU=0.40%	MEM=902MiB / 14.24GiB	MEM%=6.19%
+spark_worker_a	CPU=124.52%	MEM=1.226GiB / 14.24GiB	MEM%=8.61%
+spark_worker_b	CPU=107.91%	MEM=1.314GiB / 14.24GiB	MEM%=9.23%
+14:39:56
+spark_master	CPU=0.46%	MEM=902MiB / 14.24GiB	MEM%=6.19%
+spark_worker_a	CPU=112.21%	MEM=1.049GiB / 14.24GiB	MEM%=7.37%
+spark_worker_b	CPU=102.26%	MEM=1.315GiB / 14.24GiB	MEM%=9.23%
+14:39:59
+spark_master	CPU=0.39%	MEM=902MiB / 14.24GiB	MEM%=6.19%
+spark_worker_a	CPU=101.97%	MEM=1.127GiB / 14.24GiB	MEM%=7.91%
+spark_worker_b	CPU=126.69%	MEM=1.319GiB / 14.24GiB	MEM%=9.26%
+14:40:02
+spark_master	CPU=0.39%	MEM=902MiB / 14.24GiB	MEM%=6.19%
+spark_worker_a	CPU=132.06%	MEM=1.244GiB / 14.24GiB	MEM%=8.73%
+spark_worker_b	CPU=102.93%	MEM=1.316GiB / 14.24GiB	MEM%=9.24%
+14:40:05
+spark_master	CPU=1.69%	MEM=902.2MiB / 14.24GiB	MEM%=6.19%
+spark_worker_a	CPU=135.69%	MEM=1.121GiB / 14.24GiB	MEM%=7.87%
+spark_worker_b	CPU=128.76%	MEM=1.316GiB / 14.24GiB	MEM%=9.24%
+14:40:08
+spark_master	CPU=0.63%	MEM=902.2MiB / 14.24GiB	MEM%=6.19%
+spark_worker_a	CPU=127.84%	MEM=1.127GiB / 14.24GiB	MEM%=7.91%
+spark_worker_b	CPU=125.71%	MEM=1.064GiB / 14.24GiB	MEM%=7.47%
+14:40:11
+spark_master	CPU=0.69%	MEM=901.9MiB / 14.24GiB	MEM%=6.18%
+spark_worker_a	CPU=124.11%	MEM=1.004GiB / 14.24GiB	MEM%=7.05%
+spark_worker_b	CPU=114.19%	MEM=1.268GiB / 14.24GiB	MEM%=8.90%
+14:40:14
+spark_master	CPU=1.85%	MEM=902.4MiB / 14.24GiB	MEM%=6.19%
+spark_worker_a	CPU=135.44%	MEM=893.2MiB / 14.24GiB	MEM%=6.12%
+spark_worker_b	CPU=153.66%	MEM=984.9MiB / 14.24GiB	MEM%=6.75%
+14:40:17
+spark_master	CPU=0.51%	MEM=901.9MiB / 14.24GiB	MEM%=6.18%
+spark_worker_a	CPU=124.65%	MEM=1.055GiB / 14.24GiB	MEM%=7.41%
+spark_worker_b	CPU=136.60%	MEM=1.156GiB / 14.24GiB	MEM%=8.12%
+14:40:20
+spark_master	CPU=4.26%	MEM=902.4MiB / 14.24GiB	MEM%=6.19%
+spark_worker_a	CPU=139.62%	MEM=1.063GiB / 14.24GiB	MEM%=7.46%
+spark_worker_b	CPU=134.13%	MEM=1.167GiB / 14.24GiB	MEM%=8.19%
+14:40:23
+spark_master	CPU=4.69%	MEM=903.1MiB / 14.24GiB	MEM%=6.19%
+spark_worker_a	CPU=114.28%	MEM=1.079GiB / 14.24GiB	MEM%=7.58%
+spark_worker_b	CPU=120.00%	MEM=1.046GiB / 14.24GiB	MEM%=7.34%
+14:40:26
+spark_master	CPU=1.22%	MEM=902MiB / 14.24GiB	MEM%=6.19%
+spark_worker_a	CPU=131.57%	MEM=1.105GiB / 14.24GiB	MEM%=7.76%
+spark_worker_b	CPU=100.78%	MEM=1.189GiB / 14.24GiB	MEM%=8.35%
+14:40:29
+spark_master	CPU=5.13%	MEM=902.5MiB / 14.24GiB	MEM%=6.19%
+spark_worker_a	CPU=115.29%	MEM=1.096GiB / 14.24GiB	MEM%=7.70%
+spark_worker_b	CPU=139.26%	MEM=989MiB / 14.24GiB	MEM%=6.78%
+14:40:32
+spark_master	CPU=7.88%	MEM=902.8MiB / 14.24GiB	MEM%=6.19%
+spark_worker_a	CPU=179.70%	MEM=1.11GiB / 14.24GiB	MEM%=7.79%
+spark_worker_b	CPU=112.45%	MEM=1.123GiB / 14.24GiB	MEM%=7.88%
+14:40:35
+spark_master	CPU=0.71%	MEM=902.2MiB / 14.24GiB	MEM%=6.19%
+spark_worker_a	CPU=141.39%	MEM=920MiB / 14.24GiB	MEM%=6.31%
+spark_worker_b	CPU=131.14%	MEM=1.251GiB / 14.24GiB	MEM%=8.79%
+14:40:38
+spark_master	CPU=0.67%	MEM=902.5MiB / 14.24GiB	MEM%=6.19%
+spark_worker_a	CPU=106.86%	MEM=1.04GiB / 14.24GiB	MEM%=7.30%
+spark_worker_b	CPU=123.88%	MEM=1.26GiB / 14.24GiB	MEM%=8.85%
+14:40:41
+spark_master	CPU=2.39%	MEM=903.5MiB / 14.24GiB	MEM%=6.20%
+spark_worker_a	CPU=141.97%	MEM=1.208GiB / 14.24GiB	MEM%=8.48%
+spark_worker_b	CPU=131.57%	MEM=1.096GiB / 14.24GiB	MEM%=7.70%
+14:40:43
+spark_master	CPU=0.43%	MEM=902.4MiB / 14.24GiB	MEM%=6.19%
+spark_worker_a	CPU=116.44%	MEM=1.238GiB / 14.24GiB	MEM%=8.69%
+spark_worker_b	CPU=112.46%	MEM=1.169GiB / 14.24GiB	MEM%=8.21%
+14:40:45
+spark_master	CPU=0.42%	MEM=902.6MiB / 14.24GiB	MEM%=6.19%
+spark_worker_a	CPU=170.08%	MEM=1.24GiB / 14.24GiB	MEM%=8.71%
+spark_worker_b	CPU=144.69%	MEM=1.262GiB / 14.24GiB	MEM%=8.86%
+14:40:49
+spark_master	CPU=3.29%	MEM=903.1MiB / 14.24GiB	MEM%=6.19%
+spark_worker_a	CPU=126.46%	MEM=1.256GiB / 14.24GiB	MEM%=8.82%
+spark_worker_b	CPU=116.47%	MEM=1.32GiB / 14.24GiB	MEM%=9.27%
+14:40:52
+spark_master	CPU=2.12%	MEM=902.8MiB / 14.24GiB	MEM%=6.19%
+spark_worker_a	CPU=114.69%	MEM=1.254GiB / 14.24GiB	MEM%=8.81%
+spark_worker_b	CPU=130.61%	MEM=1.329GiB / 14.24GiB	MEM%=9.33%
+14:40:55
+spark_master	CPU=1.73%	MEM=903.1MiB / 14.24GiB	MEM%=6.19%
+spark_worker_a	CPU=101.41%	MEM=1.254GiB / 14.24GiB	MEM%=8.81%
+spark_worker_b	CPU=130.17%	MEM=1.328GiB / 14.24GiB	MEM%=9.33%
+14:40:57
+spark_master	CPU=1.43%	MEM=903.1MiB / 14.24GiB	MEM%=6.19%
+spark_worker_a	CPU=99.19%	MEM=1.254GiB / 14.24GiB	MEM%=8.81%
+spark_worker_b	CPU=100.55%	MEM=1.328GiB / 14.24GiB	MEM%=9.33%
+14:41:00
+spark_master	CPU=1.38%	MEM=902.6MiB / 14.24GiB	MEM%=6.19%
+spark_worker_a	CPU=124.09%	MEM=1.257GiB / 14.24GiB	MEM%=8.82%
+spark_worker_b	CPU=151.46%	MEM=1.327GiB / 14.24GiB	MEM%=9.32%
+14:41:03
+spark_master	CPU=0.35%	MEM=902.7MiB / 14.24GiB	MEM%=6.19%
+spark_worker_a	CPU=143.23%	MEM=1.258GiB / 14.24GiB	MEM%=8.83%
+spark_worker_b	CPU=137.22%	MEM=1.33GiB / 14.24GiB	MEM%=9.34%
+14:41:06
+spark_master	CPU=0.85%	MEM=903.6MiB / 14.24GiB	MEM%=6.20%
+spark_worker_a	CPU=102.49%	MEM=1.257GiB / 14.24GiB	MEM%=8.83%
+spark_worker_b	CPU=111.21%	MEM=1.332GiB / 14.24GiB	MEM%=9.35%
+14:41:08
+spark_master	CPU=2.48%	MEM=905.3MiB / 14.24GiB	MEM%=6.21%
+spark_worker_a	CPU=130.97%	MEM=1.266GiB / 14.24GiB	MEM%=8.89%
+spark_worker_b	CPU=154.58%	MEM=1.239GiB / 14.24GiB	MEM%=8.70%
+14:41:11
+spark_master	CPU=1.05%	MEM=905.2MiB / 14.24GiB	MEM%=6.21%
+spark_worker_a	CPU=111.41%	MEM=1.267GiB / 14.24GiB	MEM%=8.90%
+spark_worker_b	CPU=117.58%	MEM=1.199GiB / 14.24GiB	MEM%=8.42%
+14:41:14
+spark_master	CPU=0.39%	MEM=960.3MiB / 14.24GiB	MEM%=6.59%
+spark_worker_a	CPU=102.89%	MEM=1.172GiB / 14.24GiB	MEM%=8.23%
+spark_worker_b	CPU=255.85%	MEM=1.362GiB / 14.24GiB	MEM%=9.56%
+14:41:17
+spark_master	CPU=0.36%	MEM=960.7MiB / 14.24GiB	MEM%=6.59%
+spark_worker_a	CPU=104.44%	MEM=1.196GiB / 14.24GiB	MEM%=8.40%
+spark_worker_b	CPU=101.97%	MEM=1.362GiB / 14.24GiB	MEM%=9.56%
+14:41:20
+spark_master	CPU=0.63%	MEM=961.5MiB / 14.24GiB	MEM%=6.59%
+spark_worker_a	CPU=103.25%	MEM=1.245GiB / 14.24GiB	MEM%=8.74%
+spark_worker_b	CPU=103.45%	MEM=1.363GiB / 14.24GiB	MEM%=9.57%
+14:41:23
+spark_master	CPU=0.54%	MEM=960.8MiB / 14.24GiB	MEM%=6.59%
+spark_worker_a	CPU=100.55%	MEM=1.244GiB / 14.24GiB	MEM%=8.74%
+spark_worker_b	CPU=100.27%	MEM=1.363GiB / 14.24GiB	MEM%=9.57%
+14:41:26
+spark_master	CPU=0.38%	MEM=961.6MiB / 14.24GiB	MEM%=6.59%
+spark_worker_a	CPU=102.07%	MEM=1.248GiB / 14.24GiB	MEM%=8.76%
+spark_worker_b	CPU=99.25%	MEM=1.363GiB / 14.24GiB	MEM%=9.57%
+14:41:29
+spark_master	CPU=0.64%	MEM=961.5MiB / 14.24GiB	MEM%=6.59%
+spark_worker_a	CPU=99.65%	MEM=1.249GiB / 14.24GiB	MEM%=8.77%
+spark_worker_b	CPU=100.82%	MEM=1.363GiB / 14.24GiB	MEM%=9.57%
+14:41:32
+spark_master	CPU=0.35%	MEM=960.9MiB / 14.24GiB	MEM%=6.59%
+spark_worker_a	CPU=101.77%	MEM=1.25GiB / 14.24GiB	MEM%=8.78%
+spark_worker_b	CPU=100.19%	MEM=1.364GiB / 14.24GiB	MEM%=9.58%
+14:41:35
+spark_master	CPU=0.38%	MEM=961.3MiB / 14.24GiB	MEM%=6.59%
+spark_worker_a	CPU=101.30%	MEM=1.25GiB / 14.24GiB	MEM%=8.78%
+spark_worker_b	CPU=101.07%	MEM=1.365GiB / 14.24GiB	MEM%=9.58%
+14:41:38
+spark_master	CPU=0.38%	MEM=960.6MiB / 14.24GiB	MEM%=6.59%
+spark_worker_a	CPU=115.34%	MEM=1.255GiB / 14.24GiB	MEM%=8.81%
+spark_worker_b	CPU=117.17%	MEM=1.444GiB / 14.24GiB	MEM%=10.14%
+14:41:41
+spark_master	CPU=0.37%	MEM=961MiB / 14.24GiB	MEM%=6.59%
+spark_worker_a	CPU=103.69%	MEM=1.254GiB / 14.24GiB	MEM%=8.81%
+spark_worker_b	CPU=105.05%	MEM=1.442GiB / 14.24GiB	MEM%=10.13%
+14:41:44
+spark_master	CPU=0.84%	MEM=961.7MiB / 14.24GiB	MEM%=6.59%
+spark_worker_a	CPU=116.51%	MEM=1.384GiB / 14.24GiB	MEM%=9.72%
+spark_worker_b	CPU=142.81%	MEM=1.476GiB / 14.24GiB	MEM%=10.36%
+14:41:47
+spark_master	CPU=8.79%	MEM=967.3MiB / 14.24GiB	MEM%=6.63%
+spark_worker_a	CPU=115.56%	MEM=1.371GiB / 14.24GiB	MEM%=9.63%
+spark_worker_b	CPU=113.73%	MEM=1.454GiB / 14.24GiB	MEM%=10.21%
+14:41:50
+spark_master	CPU=0.41%	MEM=971.3MiB / 14.24GiB	MEM%=6.66%
+spark_worker_a	CPU=113.20%	MEM=1.354GiB / 14.24GiB	MEM%=9.51%
+spark_worker_b	CPU=106.09%	MEM=1.415GiB / 14.24GiB	MEM%=9.93%
+14:41:53
+spark_master	CPU=0.38%	MEM=995.5MiB / 14.24GiB	MEM%=6.83%
+spark_worker_a	CPU=126.30%	MEM=1.394GiB / 14.24GiB	MEM%=9.79%
+spark_worker_b	CPU=125.00%	MEM=1.372GiB / 14.24GiB	MEM%=9.63%
+14:41:57
+spark_master	CPU=0.42%	MEM=995.2MiB / 14.24GiB	MEM%=6.82%
+spark_worker_a	CPU=133.18%	MEM=1.377GiB / 14.24GiB	MEM%=9.67%
+spark_worker_b	CPU=120.96%	MEM=1.396GiB / 14.24GiB	MEM%=9.80%
+14:42:00
+spark_master	CPU=0.59%	MEM=964.4MiB / 14.24GiB	MEM%=6.61%
+spark_worker_a	CPU=103.73%	MEM=1.359GiB / 14.24GiB	MEM%=9.54%
+spark_worker_b	CPU=105.31%	MEM=1.398GiB / 14.24GiB	MEM%=9.81%
+14:42:02
+spark_master	CPU=0.51%	MEM=964MiB / 14.24GiB	MEM%=6.61%
+spark_worker_a	CPU=105.31%	MEM=1.398GiB / 14.24GiB	MEM%=9.81%
+spark_worker_b	CPU=134.09%	MEM=1.434GiB / 14.24GiB	MEM%=10.07%
+14:42:05
+spark_master	CPU=0.74%	MEM=964.8MiB / 14.24GiB	MEM%=6.62%
+spark_worker_a	CPU=113.78%	MEM=1.399GiB / 14.24GiB	MEM%=9.82%
+spark_worker_b	CPU=120.69%	MEM=1.416GiB / 14.24GiB	MEM%=9.94%
+14:42:08
+spark_master	CPU=0.38%	MEM=964.1MiB / 14.24GiB	MEM%=6.61%
+spark_worker_a	CPU=104.25%	MEM=1.438GiB / 14.24GiB	MEM%=10.10%
+spark_worker_b	CPU=388.80%	MEM=1.525GiB / 14.24GiB	MEM%=10.71%
+14:42:11
+spark_master	CPU=1.05%	MEM=964.4MiB / 14.24GiB	MEM%=6.61%
+spark_worker_a	CPU=106.97%	MEM=1.343GiB / 14.24GiB	MEM%=9.43%
+spark_worker_b	CPU=364.82%	MEM=1.523GiB / 14.24GiB	MEM%=10.69%
+14:42:14
+spark_master	CPU=0.41%	MEM=964.1MiB / 14.24GiB	MEM%=6.61%
+spark_worker_a	CPU=382.91%	MEM=1.486GiB / 14.24GiB	MEM%=10.44%
+spark_worker_b	CPU=257.82%	MEM=1.522GiB / 14.24GiB	MEM%=10.69%
+14:42:17
+spark_master	CPU=0.78%	MEM=965.3MiB / 14.24GiB	MEM%=6.62%
+spark_worker_a	CPU=340.28%	MEM=1.492GiB / 14.24GiB	MEM%=10.48%
+spark_worker_b	CPU=173.67%	MEM=1.522GiB / 14.24GiB	MEM%=10.69%
+14:42:20
+spark_master	CPU=0.60%	MEM=964.8MiB / 14.24GiB	MEM%=6.62%
+spark_worker_a	CPU=222.91%	MEM=1.491GiB / 14.24GiB	MEM%=10.47%
+spark_worker_b	CPU=200.03%	MEM=1.522GiB / 14.24GiB	MEM%=10.69%
+14:42:23
+spark_master	CPU=0.49%	MEM=964.5MiB / 14.24GiB	MEM%=6.61%
+spark_worker_a	CPU=209.83%	MEM=1.489GiB / 14.24GiB	MEM%=10.46%
+spark_worker_b	CPU=214.22%	MEM=1.523GiB / 14.24GiB	MEM%=10.69%
+14:42:26
+spark_master	CPU=0.37%	MEM=965.3MiB / 14.24GiB	MEM%=6.62%
+spark_worker_a	CPU=184.54%	MEM=1.488GiB / 14.24GiB	MEM%=10.45%
+spark_worker_b	CPU=202.40%	MEM=1.523GiB / 14.24GiB	MEM%=10.69%
+14:42:29
+spark_master	CPU=0.51%	MEM=964.9MiB / 14.24GiB	MEM%=6.62%
+spark_worker_a	CPU=206.70%	MEM=1.488GiB / 14.24GiB	MEM%=10.45%
+spark_worker_b	CPU=210.97%	MEM=1.523GiB / 14.24GiB	MEM%=10.69%
+14:42:32
+spark_master	CPU=0.41%	MEM=964.7MiB / 14.24GiB	MEM%=6.62%
+spark_worker_a	CPU=192.16%	MEM=1.488GiB / 14.24GiB	MEM%=10.45%
+spark_worker_b	CPU=249.46%	MEM=1.525GiB / 14.24GiB	MEM%=10.71%
+14:42:35
+spark_master	CPU=0.66%	MEM=965.2MiB / 14.24GiB	MEM%=6.62%
+spark_worker_a	CPU=213.58%	MEM=1.487GiB / 14.24GiB	MEM%=10.44%
+spark_worker_b	CPU=208.40%	MEM=1.525GiB / 14.24GiB	MEM%=10.71%
+14:42:38
+spark_master	CPU=0.65%	MEM=965.9MiB / 14.24GiB	MEM%=6.62%
+spark_worker_a	CPU=276.94%	MEM=1.492GiB / 14.24GiB	MEM%=10.47%
+spark_worker_b	CPU=217.95%	MEM=1.525GiB / 14.24GiB	MEM%=10.71%
+14:42:41
+spark_master	CPU=0.36%	MEM=965.2MiB / 14.24GiB	MEM%=6.62%
+spark_worker_a	CPU=212.63%	MEM=1.492GiB / 14.24GiB	MEM%=10.48%
+spark_worker_b	CPU=183.90%	MEM=1.524GiB / 14.24GiB	MEM%=10.70%
+14:42:44
+spark_master	CPU=0.69%	MEM=965.7MiB / 14.24GiB	MEM%=6.62%
+spark_worker_a	CPU=229.52%	MEM=1.492GiB / 14.24GiB	MEM%=10.48%
+spark_worker_b	CPU=215.90%	MEM=1.524GiB / 14.24GiB	MEM%=10.70%
+14:42:47
+spark_master	CPU=0.38%	MEM=965.3MiB / 14.24GiB	MEM%=6.62%
+spark_worker_a	CPU=200.35%	MEM=1.493GiB / 14.24GiB	MEM%=10.48%
+spark_worker_b	CPU=202.35%	MEM=1.523GiB / 14.24GiB	MEM%=10.70%
+14:42:50
+spark_master	CPU=0.35%	MEM=965.1MiB / 14.24GiB	MEM%=6.62%
+spark_worker_a	CPU=209.41%	MEM=1.492GiB / 14.24GiB	MEM%=10.48%
+spark_worker_b	CPU=208.78%	MEM=1.523GiB / 14.24GiB	MEM%=10.70%
+14:42:53
+spark_master	CPU=0.38%	MEM=965.4MiB / 14.24GiB	MEM%=6.62%
+spark_worker_a	CPU=211.19%	MEM=1.492GiB / 14.24GiB	MEM%=10.47%
+spark_worker_b	CPU=210.87%	MEM=1.524GiB / 14.24GiB	MEM%=10.70%
+14:42:56
+spark_master	CPU=0.37%	MEM=965.5MiB / 14.24GiB	MEM%=6.62%
+spark_worker_a	CPU=216.66%	MEM=1.489GiB / 14.24GiB	MEM%=10.46%
+spark_worker_b	CPU=266.12%	MEM=1.528GiB / 14.24GiB	MEM%=10.73%
+14:43:00
+spark_master	CPU=2.99%	MEM=966MiB / 14.24GiB	MEM%=6.62%
+spark_worker_a	CPU=220.51%	MEM=1.489GiB / 14.24GiB	MEM%=10.46%
+spark_worker_b	CPU=214.12%	MEM=1.526GiB / 14.24GiB	MEM%=10.72%
+14:43:03
+spark_master	CPU=6.44%	MEM=966.3MiB / 14.24GiB	MEM%=6.63%
+spark_worker_a	CPU=215.85%	MEM=1.493GiB / 14.24GiB	MEM%=10.49%
+spark_worker_b	CPU=211.23%	MEM=1.524GiB / 14.24GiB	MEM%=10.70%
+14:43:06
+spark_master	CPU=0.65%	MEM=966.2MiB / 14.24GiB	MEM%=6.63%
+spark_worker_a	CPU=226.00%	MEM=1.493GiB / 14.24GiB	MEM%=10.49%
+spark_worker_b	CPU=201.04%	MEM=1.524GiB / 14.24GiB	MEM%=10.70%
+14:43:09
+spark_master	CPU=0.31%	MEM=966.5MiB / 14.24GiB	MEM%=6.63%
+spark_worker_a	CPU=207.29%	MEM=1.493GiB / 14.24GiB	MEM%=10.49%
+spark_worker_b	CPU=201.96%	MEM=1.524GiB / 14.24GiB	MEM%=10.70%
+14:43:12
+spark_master	CPU=0.77%	MEM=967.1MiB / 14.24GiB	MEM%=6.63%
+spark_worker_a	CPU=185.73%	MEM=1.492GiB / 14.24GiB	MEM%=10.48%
+spark_worker_b	CPU=227.85%	MEM=1.524GiB / 14.24GiB	MEM%=10.70%
+14:43:15
+spark_master	CPU=0.63%	MEM=966.5MiB / 14.24GiB	MEM%=6.63%
+spark_worker_a	CPU=216.78%	MEM=1.492GiB / 14.24GiB	MEM%=10.48%
+spark_worker_b	CPU=212.62%	MEM=1.524GiB / 14.24GiB	MEM%=10.70%
+14:43:18
+spark_master	CPU=0.36%	MEM=966.3MiB / 14.24GiB	MEM%=6.63%
+spark_worker_a	CPU=205.13%	MEM=1.491GiB / 14.24GiB	MEM%=10.47%
+spark_worker_b	CPU=224.06%	MEM=1.524GiB / 14.24GiB	MEM%=10.70%
+14:43:21
+spark_master	CPU=0.84%	MEM=967.1MiB / 14.24GiB	MEM%=6.63%
+spark_worker_a	CPU=217.67%	MEM=1.49GiB / 14.24GiB	MEM%=10.46%
+spark_worker_b	CPU=185.19%	MEM=1.528GiB / 14.24GiB	MEM%=10.73%
+14:43:24
+spark_master	CPU=0.36%	MEM=966.4MiB / 14.24GiB	MEM%=6.63%
+spark_worker_a	CPU=286.47%	MEM=1.494GiB / 14.24GiB	MEM%=10.49%
+spark_worker_b	CPU=186.37%	MEM=1.525GiB / 14.24GiB	MEM%=10.71%
+14:43:27
+spark_master	CPU=0.37%	MEM=966.6MiB / 14.24GiB	MEM%=6.63%
+spark_worker_a	CPU=204.60%	MEM=1.495GiB / 14.24GiB	MEM%=10.50%
+spark_worker_b	CPU=229.07%	MEM=1.524GiB / 14.24GiB	MEM%=10.70%
+14:43:30
+spark_master	CPU=0.33%	MEM=967.1MiB / 14.24GiB	MEM%=6.63%
+spark_worker_a	CPU=202.00%	MEM=1.495GiB / 14.24GiB	MEM%=10.50%
+spark_worker_b	CPU=213.09%	MEM=1.523GiB / 14.24GiB	MEM%=10.70%
+14:43:33
+spark_master	CPU=0.67%	MEM=966.7MiB / 14.24GiB	MEM%=6.63%
+spark_worker_a	CPU=199.49%	MEM=1.495GiB / 14.24GiB	MEM%=10.50%
+spark_worker_b	CPU=215.45%	MEM=1.524GiB / 14.24GiB	MEM%=10.70%
+14:43:35
+spark_master	CPU=0.73%	MEM=967.3MiB / 14.24GiB	MEM%=6.63%
+spark_worker_a	CPU=181.68%	MEM=1.495GiB / 14.24GiB	MEM%=10.50%
+spark_worker_b	CPU=233.88%	MEM=1.524GiB / 14.24GiB	MEM%=10.70%
+14:43:37
+spark_master	CPU=0.33%	MEM=966.9MiB / 14.24GiB	MEM%=6.63%
+spark_worker_a	CPU=207.71%	MEM=1.494GiB / 14.24GiB	MEM%=10.49%
+spark_worker_b	CPU=196.12%	MEM=1.524GiB / 14.24GiB	MEM%=10.70%
+14:43:40
+spark_master	CPU=0.32%	MEM=966.9MiB / 14.24GiB	MEM%=6.63%
+spark_worker_a	CPU=214.53%	MEM=1.494GiB / 14.24GiB	MEM%=10.49%
+spark_worker_b	CPU=227.34%	MEM=1.524GiB / 14.24GiB	MEM%=10.70%
+14:43:43
+spark_master	CPU=0.38%	MEM=966.9MiB / 14.24GiB	MEM%=6.63%
+spark_worker_a	CPU=202.21%	MEM=1.493GiB / 14.24GiB	MEM%=10.48%
+spark_worker_b	CPU=226.06%	MEM=1.527GiB / 14.24GiB	MEM%=10.72%
+14:43:45
+spark_master	CPU=0.75%	MEM=967.7MiB / 14.24GiB	MEM%=6.64%
+spark_worker_a	CPU=233.24%	MEM=1.496GiB / 14.24GiB	MEM%=10.51%
+spark_worker_b	CPU=208.77%	MEM=1.525GiB / 14.24GiB	MEM%=10.71%
+14:43:48
+spark_master	CPU=0.31%	MEM=967.5MiB / 14.24GiB	MEM%=6.63%
+spark_worker_a	CPU=216.03%	MEM=1.496GiB / 14.24GiB	MEM%=10.50%
+spark_worker_b	CPU=196.96%	MEM=1.524GiB / 14.24GiB	MEM%=10.70%
+14:43:51
+spark_master	CPU=0.46%	MEM=967.6MiB / 14.24GiB	MEM%=6.64%
+spark_worker_a	CPU=209.94%	MEM=1.496GiB / 14.24GiB	MEM%=10.50%
+spark_worker_b	CPU=204.92%	MEM=1.524GiB / 14.24GiB	MEM%=10.70%
+14:43:54
+spark_master	CPU=0.65%	MEM=967.7MiB / 14.24GiB	MEM%=6.64%
+spark_worker_a	CPU=201.45%	MEM=1.496GiB / 14.24GiB	MEM%=10.50%
+spark_worker_b	CPU=207.72%	MEM=1.524GiB / 14.24GiB	MEM%=10.70%
+14:43:57
+spark_master	CPU=0.36%	MEM=967.3MiB / 14.24GiB	MEM%=6.63%
+spark_worker_a	CPU=215.94%	MEM=1.495GiB / 14.24GiB	MEM%=10.50%
+spark_worker_b	CPU=209.04%	MEM=1.524GiB / 14.24GiB	MEM%=10.70%
+14:44:01
+spark_master	CPU=0.36%	MEM=967.3MiB / 14.24GiB	MEM%=6.63%
+spark_worker_a	CPU=220.36%	MEM=1.494GiB / 14.24GiB	MEM%=10.49%
+spark_worker_b	CPU=232.12%	MEM=1.524GiB / 14.24GiB	MEM%=10.70%
+14:44:04
+spark_master	CPU=0.33%	MEM=967.1MiB / 14.24GiB	MEM%=6.63%
+spark_worker_a	CPU=226.96%	MEM=1.493GiB / 14.24GiB	MEM%=10.48%
+spark_worker_b	CPU=233.96%	MEM=1.528GiB / 14.24GiB	MEM%=10.73%
+14:44:07
+spark_master	CPU=6.28%	MEM=968MiB / 14.24GiB	MEM%=6.64%
+spark_worker_a	CPU=225.48%	MEM=1.493GiB / 14.24GiB	MEM%=10.48%
+spark_worker_b	CPU=181.41%	MEM=1.527GiB / 14.24GiB	MEM%=10.72%
+14:44:10
+spark_master	CPU=6.08%	MEM=969.1MiB / 14.24GiB	MEM%=6.65%
+spark_worker_a	CPU=215.12%	MEM=1.498GiB / 14.24GiB	MEM%=10.52%
+spark_worker_b	CPU=206.04%	MEM=1.526GiB / 14.24GiB	MEM%=10.71%
+14:44:13
+spark_master	CPU=0.35%	MEM=968MiB / 14.24GiB	MEM%=6.64%
+spark_worker_a	CPU=219.34%	MEM=1.497GiB / 14.24GiB	MEM%=10.51%
+spark_worker_b	CPU=194.90%	MEM=1.525GiB / 14.24GiB	MEM%=10.71%
+14:44:16
+spark_master	CPU=0.35%	MEM=968.3MiB / 14.24GiB	MEM%=6.64%
+spark_worker_a	CPU=217.20%	MEM=1.496GiB / 14.24GiB	MEM%=10.51%
+spark_worker_b	CPU=188.41%	MEM=1.525GiB / 14.24GiB	MEM%=10.71%
+14:44:19
+spark_master	CPU=0.58%	MEM=968.6MiB / 14.24GiB	MEM%=6.64%
+spark_worker_a	CPU=188.93%	MEM=1.496GiB / 14.24GiB	MEM%=10.50%
+spark_worker_b	CPU=201.26%	MEM=1.525GiB / 14.24GiB	MEM%=10.71%
+14:44:22
+spark_master	CPU=0.34%	MEM=968.5MiB / 14.24GiB	MEM%=6.64%
+spark_worker_a	CPU=204.06%	MEM=1.496GiB / 14.24GiB	MEM%=10.51%
+spark_worker_b	CPU=225.78%	MEM=1.524GiB / 14.24GiB	MEM%=10.70%
+14:44:25
+spark_master	CPU=0.62%	MEM=968.3MiB / 14.24GiB	MEM%=6.64%
+spark_worker_a	CPU=205.72%	MEM=1.495GiB / 14.24GiB	MEM%=10.50%
+spark_worker_b	CPU=198.30%	MEM=1.524GiB / 14.24GiB	MEM%=10.70%
+14:44:28
+spark_master	CPU=0.33%	MEM=968.6MiB / 14.24GiB	MEM%=6.64%
+spark_worker_a	CPU=197.99%	MEM=1.494GiB / 14.24GiB	MEM%=10.49%
+spark_worker_b	CPU=202.66%	MEM=1.524GiB / 14.24GiB	MEM%=10.70%
+14:44:31
+spark_master	CPU=0.78%	MEM=969.4MiB / 14.24GiB	MEM%=6.65%
+spark_worker_a	CPU=217.51%	MEM=1.496GiB / 14.24GiB	MEM%=10.50%
+spark_worker_b	CPU=183.06%	MEM=1.526GiB / 14.24GiB	MEM%=10.72%
+14:44:34
+spark_master	CPU=0.34%	MEM=968.5MiB / 14.24GiB	MEM%=6.64%
+spark_worker_a	CPU=172.56%	MEM=1.498GiB / 14.24GiB	MEM%=10.52%
+spark_worker_b	CPU=164.60%	MEM=1.525GiB / 14.24GiB	MEM%=10.71%
+14:44:37
+spark_master	CPU=0.35%	MEM=969.1MiB / 14.24GiB	MEM%=6.65%
+spark_worker_a	CPU=214.59%	MEM=1.498GiB / 14.24GiB	MEM%=10.52%
+spark_worker_b	CPU=197.67%	MEM=1.525GiB / 14.24GiB	MEM%=10.71%
+14:44:40
+spark_master	CPU=0.68%	MEM=969.2MiB / 14.24GiB	MEM%=6.65%
+spark_worker_a	CPU=199.67%	MEM=1.498GiB / 14.24GiB	MEM%=10.52%
+spark_worker_b	CPU=183.93%	MEM=1.525GiB / 14.24GiB	MEM%=10.71%
+14:44:43
+spark_master	CPU=0.49%	MEM=968.9MiB / 14.24GiB	MEM%=6.64%
+spark_worker_a	CPU=201.79%	MEM=1.497GiB / 14.24GiB	MEM%=10.52%
+spark_worker_b	CPU=199.84%	MEM=1.525GiB / 14.24GiB	MEM%=10.71%
+14:44:46
+spark_master	CPU=0.43%	MEM=969.3MiB / 14.24GiB	MEM%=6.65%
+spark_worker_a	CPU=211.53%	MEM=1.496GiB / 14.24GiB	MEM%=10.50%
+spark_worker_b	CPU=204.74%	MEM=1.525GiB / 14.24GiB	MEM%=10.71%
+14:44:49
+spark_master	CPU=0.34%	MEM=969.1MiB / 14.24GiB	MEM%=6.65%
+spark_worker_a	CPU=203.47%	MEM=1.495GiB / 14.24GiB	MEM%=10.50%
+spark_worker_b	CPU=206.20%	MEM=1.525GiB / 14.24GiB	MEM%=10.71%
+14:44:52
+spark_master	CPU=0.48%	MEM=969.4MiB / 14.24GiB	MEM%=6.65%
+spark_worker_a	CPU=212.44%	MEM=1.495GiB / 14.24GiB	MEM%=10.50%
+spark_worker_b	CPU=202.30%	MEM=1.525GiB / 14.24GiB	MEM%=10.71%
+14:44:55
+spark_master	CPU=0.56%	MEM=969.5MiB / 14.24GiB	MEM%=6.65%
+spark_worker_a	CPU=206.87%	MEM=1.495GiB / 14.24GiB	MEM%=10.50%
+spark_worker_b	CPU=234.14%	MEM=1.528GiB / 14.24GiB	MEM%=10.73%
+14:44:58
+spark_master	CPU=0.51%	MEM=969.6MiB / 14.24GiB	MEM%=6.65%
+spark_worker_a	CPU=201.85%	MEM=1.498GiB / 14.24GiB	MEM%=10.52%
+spark_worker_b	CPU=224.67%	MEM=1.526GiB / 14.24GiB	MEM%=10.71%
+14:45:02
+spark_master	CPU=0.32%	MEM=969.9MiB / 14.24GiB	MEM%=6.65%
+spark_worker_a	CPU=203.85%	MEM=1.499GiB / 14.24GiB	MEM%=10.52%
+spark_worker_b	CPU=219.08%	MEM=1.526GiB / 14.24GiB	MEM%=10.72%
+14:45:05
+spark_master	CPU=0.62%	MEM=970.2MiB / 14.24GiB	MEM%=6.65%
+spark_worker_a	CPU=205.70%	MEM=1.498GiB / 14.24GiB	MEM%=10.52%
+spark_worker_b	CPU=204.87%	MEM=1.525GiB / 14.24GiB	MEM%=10.71%
+14:45:08
+spark_master	CPU=0.35%	MEM=969.5MiB / 14.24GiB	MEM%=6.65%
+spark_worker_a	CPU=220.55%	MEM=1.498GiB / 14.24GiB	MEM%=10.52%
+spark_worker_b	CPU=206.13%	MEM=1.525GiB / 14.24GiB	MEM%=10.71%
+14:45:11
+spark_master	CPU=0.91%	MEM=970MiB / 14.24GiB	MEM%=6.65%
+spark_worker_a	CPU=201.26%	MEM=1.497GiB / 14.24GiB	MEM%=10.51%
+spark_worker_b	CPU=226.39%	MEM=1.526GiB / 14.24GiB	MEM%=10.71%
+14:45:14
+spark_master	CPU=0.37%	MEM=969.6MiB / 14.24GiB	MEM%=6.65%
+spark_worker_a	CPU=206.09%	MEM=1.496GiB / 14.24GiB	MEM%=10.50%
+spark_worker_b	CPU=206.27%	MEM=1.526GiB / 14.24GiB	MEM%=10.71%
+14:45:17
+spark_master	CPU=0.36%	MEM=969.7MiB / 14.24GiB	MEM%=6.65%
+spark_worker_a	CPU=201.35%	MEM=1.495GiB / 14.24GiB	MEM%=10.50%
+spark_worker_b	CPU=273.47%	MEM=1.529GiB / 14.24GiB	MEM%=10.74%
+14:45:20
+spark_master	CPU=0.37%	MEM=969.8MiB / 14.24GiB	MEM%=6.65%
+spark_worker_a	CPU=222.97%	MEM=1.495GiB / 14.24GiB	MEM%=10.50%
+spark_worker_b	CPU=210.70%	MEM=1.528GiB / 14.24GiB	MEM%=10.73%
+14:45:23
+spark_master	CPU=0.40%	MEM=969.7MiB / 14.24GiB	MEM%=6.65%
+spark_worker_a	CPU=208.43%	MEM=1.499GiB / 14.24GiB	MEM%=10.53%
+spark_worker_b	CPU=205.05%	MEM=1.526GiB / 14.24GiB	MEM%=10.72%
+14:45:26
+spark_master	CPU=0.35%	MEM=970MiB / 14.24GiB	MEM%=6.65%
+spark_worker_a	CPU=196.81%	MEM=1.499GiB / 14.24GiB	MEM%=10.53%
+spark_worker_b	CPU=215.52%	MEM=1.526GiB / 14.24GiB	MEM%=10.72%
+14:45:29
+spark_master	CPU=0.50%	MEM=970.5MiB / 14.24GiB	MEM%=6.66%
+spark_worker_a	CPU=210.30%	MEM=1.497GiB / 14.24GiB	MEM%=10.51%
+spark_worker_b	CPU=212.25%	MEM=1.525GiB / 14.24GiB	MEM%=10.71%
+14:45:32
+spark_master	CPU=0.36%	MEM=969.9MiB / 14.24GiB	MEM%=6.65%
+spark_worker_a	CPU=188.73%	MEM=1.497GiB / 14.24GiB	MEM%=10.51%
+spark_worker_b	CPU=219.93%	MEM=1.524GiB / 14.24GiB	MEM%=10.70%
+14:45:35
+spark_master	CPU=0.37%	MEM=970MiB / 14.24GiB	MEM%=6.65%
+spark_worker_a	CPU=208.92%	MEM=1.497GiB / 14.24GiB	MEM%=10.51%
+spark_worker_b	CPU=200.94%	MEM=1.522GiB / 14.24GiB	MEM%=10.69%
+14:45:38
+spark_master	CPU=0.57%	MEM=970.6MiB / 14.24GiB	MEM%=6.66%
+spark_worker_a	CPU=212.18%	MEM=1.497GiB / 14.24GiB	MEM%=10.51%
+spark_worker_b	CPU=210.58%	MEM=1.523GiB / 14.24GiB	MEM%=10.69%
+14:45:41
+spark_master	CPU=0.84%	MEM=971.1MiB / 14.24GiB	MEM%=6.66%
+spark_worker_a	CPU=206.01%	MEM=1.497GiB / 14.24GiB	MEM%=10.51%
+spark_worker_b	CPU=206.78%	MEM=1.523GiB / 14.24GiB	MEM%=10.70%
+14:45:44
+spark_master	CPU=0.53%	MEM=970.3MiB / 14.24GiB	MEM%=6.65%
+spark_worker_a	CPU=213.28%	MEM=1.498GiB / 14.24GiB	MEM%=10.52%
+spark_worker_b	CPU=210.53%	MEM=1.521GiB / 14.24GiB	MEM%=10.68%
+14:45:47
+spark_master	CPU=0.38%	MEM=970.5MiB / 14.24GiB	MEM%=6.65%
+spark_worker_a	CPU=187.23%	MEM=1.497GiB / 14.24GiB	MEM%=10.51%
+spark_worker_b	CPU=192.98%	MEM=1.522GiB / 14.24GiB	MEM%=10.69%
+14:45:50
+spark_master	CPU=0.67%	MEM=971.1MiB / 14.24GiB	MEM%=6.66%
+spark_worker_a	CPU=201.37%	MEM=1.497GiB / 14.24GiB	MEM%=10.51%
+spark_worker_b	CPU=200.80%	MEM=1.521GiB / 14.24GiB	MEM%=10.68%
+14:45:53
+spark_master	CPU=0.33%	MEM=970.4MiB / 14.24GiB	MEM%=6.65%
+spark_worker_a	CPU=208.79%	MEM=1.497GiB / 14.24GiB	MEM%=10.51%
+spark_worker_b	CPU=184.77%	MEM=1.522GiB / 14.24GiB	MEM%=10.68%
+14:45:56
+spark_master	CPU=0.35%	MEM=970.9MiB / 14.24GiB	MEM%=6.66%
+spark_worker_a	CPU=188.17%	MEM=1.496GiB / 14.24GiB	MEM%=10.51%
+spark_worker_b	CPU=223.27%	MEM=1.522GiB / 14.24GiB	MEM%=10.68%
+14:46:00
+spark_master	CPU=0.37%	MEM=971MiB / 14.24GiB	MEM%=6.66%
+spark_worker_a	CPU=207.87%	MEM=1.497GiB / 14.24GiB	MEM%=10.51%
+spark_worker_b	CPU=215.57%	MEM=1.522GiB / 14.24GiB	MEM%=10.69%
+14:46:03
+spark_master	CPU=0.33%	MEM=971.1MiB / 14.24GiB	MEM%=6.66%
+spark_worker_a	CPU=204.36%	MEM=1.496GiB / 14.24GiB	MEM%=10.50%
+spark_worker_b	CPU=230.91%	MEM=1.522GiB / 14.24GiB	MEM%=10.69%
+14:46:06
+spark_master	CPU=0.53%	MEM=971.3MiB / 14.24GiB	MEM%=6.66%
+spark_worker_a	CPU=215.75%	MEM=1.496GiB / 14.24GiB	MEM%=10.51%
+spark_worker_b	CPU=205.87%	MEM=1.524GiB / 14.24GiB	MEM%=10.70%
+14:46:09
+spark_master	CPU=0.63%	MEM=971MiB / 14.24GiB	MEM%=6.66%
+spark_worker_a	CPU=252.52%	MEM=1.5GiB / 14.24GiB	MEM%=10.53%
+spark_worker_b	CPU=214.25%	MEM=1.523GiB / 14.24GiB	MEM%=10.69%
+14:46:12
+spark_master	CPU=0.59%	MEM=971.6MiB / 14.24GiB	MEM%=6.66%
+spark_worker_a	CPU=203.19%	MEM=1.498GiB / 14.24GiB	MEM%=10.52%
+spark_worker_b	CPU=213.96%	MEM=1.522GiB / 14.24GiB	MEM%=10.69%
+14:46:14
+spark_master	CPU=0.36%	MEM=971.3MiB / 14.24GiB	MEM%=6.66%
+spark_worker_a	CPU=193.70%	MEM=1.501GiB / 14.24GiB	MEM%=10.54%
+spark_worker_b	CPU=198.00%	MEM=1.522GiB / 14.24GiB	MEM%=10.69%
+14:46:17
+spark_master	CPU=0.32%	MEM=972MiB / 14.24GiB	MEM%=6.67%
+spark_worker_a	CPU=214.56%	MEM=1.498GiB / 14.24GiB	MEM%=10.52%
+spark_worker_b	CPU=189.67%	MEM=1.522GiB / 14.24GiB	MEM%=10.69%
+14:46:20
+spark_master	CPU=0.55%	MEM=972.3MiB / 14.24GiB	MEM%=6.67%
+spark_worker_a	CPU=197.54%	MEM=1.497GiB / 14.24GiB	MEM%=10.51%
+spark_worker_b	CPU=205.86%	MEM=1.522GiB / 14.24GiB	MEM%=10.68%
+14:46:23
+spark_master	CPU=0.54%	MEM=972.4MiB / 14.24GiB	MEM%=6.67%
+spark_worker_a	CPU=222.30%	MEM=1.497GiB / 14.24GiB	MEM%=10.52%
+spark_worker_b	CPU=202.32%	MEM=1.521GiB / 14.24GiB	MEM%=10.68%
+14:46:26
+spark_master	CPU=0.45%	MEM=972.5MiB / 14.24GiB	MEM%=6.67%
+spark_worker_a	CPU=217.26%	MEM=1.498GiB / 14.24GiB	MEM%=10.52%
+spark_worker_b	CPU=200.67%	MEM=1.521GiB / 14.24GiB	MEM%=10.68%
+14:46:29
+spark_master	CPU=0.39%	MEM=972.3MiB / 14.24GiB	MEM%=6.67%
+spark_worker_a	CPU=210.98%	MEM=1.497GiB / 14.24GiB	MEM%=10.51%
+spark_worker_b	CPU=259.03%	MEM=1.525GiB / 14.24GiB	MEM%=10.71%
+14:46:32
+spark_master	CPU=0.39%	MEM=972.6MiB / 14.24GiB	MEM%=6.67%
+spark_worker_a	CPU=213.23%	MEM=1.497GiB / 14.24GiB	MEM%=10.51%
+spark_worker_b	CPU=208.71%	MEM=1.526GiB / 14.24GiB	MEM%=10.71%
+14:46:35
+spark_master	CPU=0.48%	MEM=972.4MiB / 14.24GiB	MEM%=6.67%
+spark_worker_a	CPU=199.76%	MEM=1.501GiB / 14.24GiB	MEM%=10.54%
+spark_worker_b	CPU=222.82%	MEM=1.523GiB / 14.24GiB	MEM%=10.70%
+14:46:38
+spark_master	CPU=0.58%	MEM=972.6MiB / 14.24GiB	MEM%=6.67%
+spark_worker_a	CPU=208.72%	MEM=1.501GiB / 14.24GiB	MEM%=10.54%
+spark_worker_b	CPU=200.21%	MEM=1.523GiB / 14.24GiB	MEM%=10.70%
+14:46:41
+spark_master	CPU=0.41%	MEM=972.6MiB / 14.24GiB	MEM%=6.67%
+spark_worker_a	CPU=199.54%	MEM=1.499GiB / 14.24GiB	MEM%=10.53%
+spark_worker_b	CPU=208.22%	MEM=1.523GiB / 14.24GiB	MEM%=10.69%
+14:46:44
+spark_master	CPU=0.89%	MEM=973.1MiB / 14.24GiB	MEM%=6.67%
+spark_worker_a	CPU=194.03%	MEM=1.5GiB / 14.24GiB	MEM%=10.53%
+spark_worker_b	CPU=203.80%	MEM=1.522GiB / 14.24GiB	MEM%=10.69%
+14:46:47
+spark_master	CPU=0.35%	MEM=972.4MiB / 14.24GiB	MEM%=6.67%
+spark_worker_a	CPU=175.80%	MEM=1.498GiB / 14.24GiB	MEM%=10.52%
+spark_worker_b	CPU=212.31%	MEM=1.522GiB / 14.24GiB	MEM%=10.69%
+14:46:49
+spark_master	CPU=0.37%	MEM=972.4MiB / 14.24GiB	MEM%=6.67%
+spark_worker_a	CPU=214.94%	MEM=1.498GiB / 14.24GiB	MEM%=10.52%
+spark_worker_b	CPU=198.63%	MEM=1.522GiB / 14.24GiB	MEM%=10.69%
+14:46:52
+spark_master	CPU=5.27%	MEM=974.2MiB / 14.24GiB	MEM%=6.68%
+spark_worker_a	CPU=227.12%	MEM=1.498GiB / 14.24GiB	MEM%=10.52%
+spark_worker_b	CPU=208.85%	MEM=1.522GiB / 14.24GiB	MEM%=10.69%
+14:46:56
+spark_master	CPU=0.60%	MEM=973.4MiB / 14.24GiB	MEM%=6.67%
+spark_worker_a	CPU=212.80%	MEM=1.498GiB / 14.24GiB	MEM%=10.52%
+spark_worker_b	CPU=223.09%	MEM=1.526GiB / 14.24GiB	MEM%=10.72%
+14:46:59
+spark_master	CPU=0.58%	MEM=973.6MiB / 14.24GiB	MEM%=6.68%
+spark_worker_a	CPU=247.92%	MEM=1.501GiB / 14.24GiB	MEM%=10.54%
+spark_worker_b	CPU=222.37%	MEM=1.523GiB / 14.24GiB	MEM%=10.70%
+14:47:02
+spark_master	CPU=0.34%	MEM=974MiB / 14.24GiB	MEM%=6.68%
+spark_worker_a	CPU=199.45%	MEM=1.5GiB / 14.24GiB	MEM%=10.53%
+spark_worker_b	CPU=203.37%	MEM=1.523GiB / 14.24GiB	MEM%=10.70%
+14:47:05
+spark_master	CPU=4.86%	MEM=975.4MiB / 14.24GiB	MEM%=6.69%
+spark_worker_a	CPU=217.46%	MEM=1.5GiB / 14.24GiB	MEM%=10.53%
+spark_worker_b	CPU=200.09%	MEM=1.522GiB / 14.24GiB	MEM%=10.69%
+14:47:08
+spark_master	CPU=0.33%	MEM=975.4MiB / 14.24GiB	MEM%=6.69%
+spark_worker_a	CPU=207.47%	MEM=1.499GiB / 14.24GiB	MEM%=10.52%
+spark_worker_b	CPU=198.44%	MEM=1.522GiB / 14.24GiB	MEM%=10.69%
+14:47:11
+spark_master	CPU=0.60%	MEM=975.9MiB / 14.24GiB	MEM%=6.69%
+spark_worker_a	CPU=218.69%	MEM=1.499GiB / 14.24GiB	MEM%=10.52%
+spark_worker_b	CPU=207.61%	MEM=1.522GiB / 14.24GiB	MEM%=10.69%
+14:47:14
+spark_master	CPU=0.33%	MEM=975.5MiB / 14.24GiB	MEM%=6.69%
+spark_worker_a	CPU=207.56%	MEM=1.498GiB / 14.24GiB	MEM%=10.52%
+spark_worker_b	CPU=228.13%	MEM=1.521GiB / 14.24GiB	MEM%=10.68%
+14:47:17
+spark_master	CPU=0.34%	MEM=975.5MiB / 14.24GiB	MEM%=6.69%
+spark_worker_a	CPU=217.97%	MEM=1.498GiB / 14.24GiB	MEM%=10.52%
+spark_worker_b	CPU=243.18%	MEM=1.525GiB / 14.24GiB	MEM%=10.71%
+14:47:20
+spark_master	CPU=0.45%	MEM=975.7MiB / 14.24GiB	MEM%=6.69%
+spark_worker_a	CPU=207.00%	MEM=1.498GiB / 14.24GiB	MEM%=10.52%
+spark_worker_b	CPU=198.59%	MEM=1.525GiB / 14.24GiB	MEM%=10.71%
+14:47:22
+spark_master	CPU=0.36%	MEM=976.1MiB / 14.24GiB	MEM%=6.69%
+spark_worker_a	CPU=261.52%	MEM=1.502GiB / 14.24GiB	MEM%=10.54%
+spark_worker_b	CPU=203.67%	MEM=1.525GiB / 14.24GiB	MEM%=10.71%
+14:47:25
+spark_master	CPU=4.46%	MEM=977.5MiB / 14.24GiB	MEM%=6.70%
+spark_worker_a	CPU=206.16%	MEM=1.501GiB / 14.24GiB	MEM%=10.54%
+spark_worker_b	CPU=197.56%	MEM=1.523GiB / 14.24GiB	MEM%=10.69%
+14:47:28
+spark_master	CPU=0.35%	MEM=976.5MiB / 14.24GiB	MEM%=6.70%
+spark_worker_a	CPU=214.75%	MEM=1.503GiB / 14.24GiB	MEM%=10.56%
+spark_worker_b	CPU=197.83%	MEM=1.522GiB / 14.24GiB	MEM%=10.69%
+14:47:31
+spark_master	CPU=5.42%	MEM=977.6MiB / 14.24GiB	MEM%=6.70%
+spark_worker_a	CPU=210.21%	MEM=1.503GiB / 14.24GiB	MEM%=10.55%
+spark_worker_b	CPU=218.94%	MEM=1.524GiB / 14.24GiB	MEM%=10.70%
+14:47:34
+spark_master	CPU=0.67%	MEM=977.4MiB / 14.24GiB	MEM%=6.70%
+spark_worker_a	CPU=223.55%	MEM=1.502GiB / 14.24GiB	MEM%=10.55%
+spark_worker_b	CPU=197.77%	MEM=1.524GiB / 14.24GiB	MEM%=10.70%
+14:47:37
+spark_master	CPU=0.37%	MEM=976.9MiB / 14.24GiB	MEM%=6.70%
+spark_worker_a	CPU=206.26%	MEM=1.501GiB / 14.24GiB	MEM%=10.54%
+spark_worker_b	CPU=204.00%	MEM=1.524GiB / 14.24GiB	MEM%=10.70%
+14:47:40
+spark_master	CPU=0.33%	MEM=977.6MiB / 14.24GiB	MEM%=6.70%
+spark_worker_a	CPU=214.27%	MEM=1.501GiB / 14.24GiB	MEM%=10.54%
+spark_worker_b	CPU=238.28%	MEM=1.528GiB / 14.24GiB	MEM%=10.73%
+14:47:43
+spark_master	CPU=0.34%	MEM=977.3MiB / 14.24GiB	MEM%=6.70%
+spark_worker_a	CPU=215.57%	MEM=1.503GiB / 14.24GiB	MEM%=10.55%
+spark_worker_b	CPU=225.08%	MEM=1.528GiB / 14.24GiB	MEM%=10.73%
+14:47:46
+spark_master	CPU=0.40%	MEM=978.3MiB / 14.24GiB	MEM%=6.71%
+spark_worker_a	CPU=195.31%	MEM=1.504GiB / 14.24GiB	MEM%=10.56%
+spark_worker_b	CPU=202.68%	MEM=1.526GiB / 14.24GiB	MEM%=10.72%
+14:47:49
+spark_master	CPU=0.47%	MEM=978.1MiB / 14.24GiB	MEM%=6.71%
+spark_worker_a	CPU=207.56%	MEM=1.505GiB / 14.24GiB	MEM%=10.57%
+spark_worker_b	CPU=203.02%	MEM=1.526GiB / 14.24GiB	MEM%=10.71%
+14:47:52
+spark_master	CPU=0.58%	MEM=978.4MiB / 14.24GiB	MEM%=6.71%
+spark_worker_a	CPU=191.28%	MEM=1.503GiB / 14.24GiB	MEM%=10.55%
+spark_worker_b	CPU=202.73%	MEM=1.525GiB / 14.24GiB	MEM%=10.71%
+14:47:55
+spark_master	CPU=3.48%	MEM=978.9MiB / 14.24GiB	MEM%=6.71%
+spark_worker_a	CPU=208.87%	MEM=1.503GiB / 14.24GiB	MEM%=10.55%
+spark_worker_b	CPU=34.25%	MEM=1.472GiB / 14.24GiB	MEM%=10.34%
+14:47:58
+spark_master	CPU=6.54%	MEM=208.2MiB / 14.24GiB	MEM%=1.43%
+spark_worker_a	CPU=0.09%	MEM=109.9MiB / 14.24GiB	MEM%=0.75%
+spark_worker_b	CPU=41.85%	MEM=99.53MiB / 14.24GiB	MEM%=0.68%
+14:48:01
+spark_master	CPU=0.12%	MEM=206.7MiB / 14.24GiB	MEM%=1.42%
+spark_worker_a	CPU=0.12%	MEM=109.9MiB / 14.24GiB	MEM%=0.75%
+spark_worker_b	CPU=0.10%	MEM=98.43MiB / 14.24GiB	MEM%=0.67%
